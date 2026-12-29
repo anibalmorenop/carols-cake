@@ -31,3 +31,5 @@ Vercel detecta Next.js automaticamente.
 
 - Instagram: `los_dulcitosdecaro`
 - WhatsApp: `+584166569643`
+
+Prueba de vista previa en Coolify.
